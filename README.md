@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Obaid ur Rehman
 
-<!--
-**obaid-ur-rehman-eng/obaid-ur-rehman-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student focusing on AI Engineering.
 
-Here are some ideas to get you started:
+## About me
+I am studying Computer Science and learning AI engineering step by step.
+I have worked with Python, NumPy, Pandas, Matplotlib and Seaborn.
+Right now I am learning Git and GitHub and organizing my work here.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Learning roadmap
+Python → Git and GitHub → NumPy and Pandas → Data Visualization → Automation → Machine Learning → Deep Learning → NLP and Transformers → LLMs and Prompt Engineering → RAG → AI Agents → Deployment and MLOps
+
+## Projects
+Coming soon. I will add links here as I finish each project.
