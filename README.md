@@ -11,4 +11,4 @@ Right now I am learning Git and GitHub and organizing my work here.
 Python → Git and GitHub → NumPy and Pandas → Data Visualization → Automation → Machine Learning → Deep Learning → NLP and Transformers → LLMs and Prompt Engineering → RAG → AI Agents → Deployment and MLOps
 
 ## Projects
-Coming soon. I will add links here as I finish each project.
+- [Hotel Management System](https://github.com/obaid-ur-rehman-eng/hotel-management-system): Python CLI app to manage hotel rooms, check-ins and check-outs, with CSV storage.
