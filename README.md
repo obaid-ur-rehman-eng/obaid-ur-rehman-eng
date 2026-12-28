@@ -12,3 +12,4 @@ Python → Git and GitHub → NumPy and Pandas → Data Visualization → Automa
 
 ## Projects
 - [Hotel Management System](https://github.com/obaid-ur-rehman-eng/hotel-management-system): Python CLI app to manage hotel rooms, check-ins and check-outs, with CSV storage.
+- [Expense Tracker](https://github.com/obaid-ur-rehman-eng/Expense_tracker): Python CLI app to add, view, and track daily expenses with CSV storage.
